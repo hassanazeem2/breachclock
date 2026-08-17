@@ -180,7 +180,12 @@ def main():
         
         # Generate chart
         print("\n[*] Generating timeline chart...")
-        generate_timeline_chart(events, exposure_time, args.chart)
+        generate_timeline_chart(
+            events,
+            exposure_time,
+            args.chart,
+            as_of_time=current,
+        )
     else:
         print("\n[-] No public exposure detected")
 
